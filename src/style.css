@@ -1,0 +1,83 @@
+/* Estilos generales del cuerpo de la página */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f6fa;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* Contenedor principal que centra y limita el ancho del contenido */
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  background: rgba(100, 98, 98, 0.26);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Contenedor flexible para las tarjetas de candidatos */
+.candidatos {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+  flex-wrap: wrap; /* Permite que las tarjetas se ajusten en pantallas pequeñas */
+}
+
+/* Estilos para las tarjetas individuales de candidatos */
+.candidato {
+  background: #eef1f7;
+  border-radius: 10px;
+  padding: 20px;
+  width: 200px;
+  margin: 10px;
+  transition: 0.3s; /* Transición suave para la animación al pasar el mouse */
+}
+
+/* Efecto de escala al pasar el mouse sobre la tarjeta */
+.candidato:hover {
+  transform: scale(1.05);
+}
+
+/* Estilo para las imágenes de los candidatos */
+.candidato img {
+  border-radius: 50%; /* Hace las imágenes circulares */
+  width: 100px;
+  height: 100px;
+}
+
+/* Estilos para los botones de votación */
+.btn-votar {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin-top: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Efecto al pasar el mouse sobre el botón */
+.btn-votar:hover {
+  background-color: #1d6fa5;
+}
+
+/* Estilos para la sección de resultados */
+.resultado {
+  margin-top: 30px;
+}
+
+/* Lista de resultados sin viñetas */
+.resultado ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* Estilo para cada elemento de la lista de resultados */
+.resultado li {
+  background: #dcdde1;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 8px;
+}

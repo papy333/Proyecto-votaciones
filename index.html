@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<!-- Este es el documento principal que estructura la aplicación de votación -->
+<html lang="es">
+  <head>
+    <!-- Configuración básica del documento -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Votaciones 2025</title>
+    <!-- Enlace a los estilos CSS -->
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <!-- Contenedor principal de la aplicación -->
+    <div class="container">
+      <h1>🗳️ Elecciones 2025</h1>
+      <p>Selecciona tu candidato favorito y vota.</p>
+
+      <!-- Sección que muestra las tarjetas de los candidatos -->
+      <div class="candidatos">
+        <div class="candidato">
+          <img src="src/IMG/candidato-1.png" alt="Candidato 1" />
+          <h3>Cubo</h3>
+          <button class="btn-votar" data-candidato="Cubo">Votar</button>
+        </div>
+
+        <div class="candidato">
+          <img src="src/IMG/candidato-2.png" alt="Candidato 2" />
+          <h3>BMO</h3>
+          <button class="btn-votar" data-candidato="BMO">Votar</button>
+        </div>
+
+        <div class="candidato">
+          <img src="src/IMG/candidato-.png" alt="Candidato 3" />
+          <h3>Infiltrado</h3>
+          <button class="btn-votar" data-candidato="Infiltrado">Votar</button>
+        </div>
+      </div>
+
+      <div class="resultado">
+        <h2>Resultados</h2>
+        <ul id="lista-resultados"></ul>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
